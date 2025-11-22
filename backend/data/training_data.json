@@ -1,0 +1,19 @@
+{
+  "clarity_criteria": "Evaluate clarity based on articulation, pacing, and minimal use of filler words.",
+  "confidence_criteria": "Evaluate confidence based on steady tone, assertive language, and flow.",
+  "structure_criteria": "Evaluate structure based on logical flow, clear introduction, and conclusion.",
+  "examples": [
+    {
+      "id": "training-1763736243616",
+      "transcript": " My name is Sumanthi Parig, and I have done my SLC in Sri Harivit Dali Ughakur, and my\n P.U. in my S.P.U. College Balagami.\n And I have completed my engineering in KLE College of Engineering and Technology CICODI,\n where I scored ACGPA and I passed out in 2023.\n I have worked on multiple projects like enterprise retail programming, sales force, HR and payroll\n services, doctor module, EVA, that is enterprise visual aid.\n Now, my previous company was for MIT services private limited, and now I am joining your\n company, which is Bedstone Mobility Solutions.\n This is my brief introduction, thank you.\n",
+      "duration": 46.74,
+      "approved_scores": {
+        "clarity": 10,
+        "confidence": 7,
+        "structure": 7
+      },
+      "feedback": "",
+      "timestamp": "2025-11-21T14:45:36.279Z"
+    }
+  ]
+}
