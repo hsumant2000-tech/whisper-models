@@ -1,0 +1,38 @@
+{
+    "default": {
+        "weights": {
+            "audio": 0.40,
+            "text": 0.30,
+            "ai": 0.20,
+            "timing": 0.10
+        },
+        "confidence_criteria": "Evaluate confidence based on steady tone, assertive language, and flow."
+    },
+    "pricefx": {
+        "weights": {
+            "audio": 0.35,
+            "text": 0.35,
+            "ai": 0.20,
+            "timing": 0.10
+        },
+        "confidence_criteria": "Evaluate technical confidence in PriceFx concepts, assertive pricing recommendations, and clear articulation of complex pricing strategies. Look for domain expertise, decisive language, and confident explanation of technical implementations."
+    },
+    "developer": {
+        "weights": {
+            "audio": 0.30,
+            "text": 0.40,
+            "ai": 0.20,
+            "timing": 0.10
+        },
+        "confidence_criteria": "Evaluate technical precision, confident code explanations, and problem-solving clarity. Look for assertive technical language, clear reasoning, and confident discussion of architectural decisions and debugging approaches."
+    },
+    "hr": {
+        "weights": {
+            "audio": 0.45,
+            "text": 0.25,
+            "ai": 0.20,
+            "timing": 0.10
+        },
+        "confidence_criteria": "Evaluate interpersonal confidence, emotional intelligence, and communication clarity. Look for warm but assertive tone, confident discussion of team dynamics, and clear articulation of career goals and conflict resolution."
+    }
+}

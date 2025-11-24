@@ -1,43 +1,43 @@
 import { useState } from 'react';
-import { Plus, Trash2, Save, Check, BookOpen, Brain, Sparkles, PenTool, ExternalLink, Clock } from 'lucide-react';
+import { Plus, Trash2, Save, Check, Brain, Sparkles, PenTool, ExternalLink, Clock } from 'lucide-react';
 import { motion } from 'framer-motion';
 import type { InterviewConfig, Question } from '../types';
 
 const PREDEFINED_MODULES = {
-    fluency: {
-        title: 'Language Fluency',
-        icon: BookOpen,
-        description: 'Assess communication skills and vocabulary.',
-        questions: [
-            "Tell me about yourself and your background.",
-            "Describe a challenging situation you faced and how you handled it.",
-            "What are your long-term career goals?",
-            "Explain a complex topic to someone who knows nothing about it.",
-            "Discuss a book or movie you recently enjoyed and why."
-        ]
-    },
-    thinking: {
-        title: 'Thinking Ability',
+    pricefx: {
+        title: 'PriceFx Consultant',
         icon: Brain,
-        description: 'Evaluate problem-solving and critical thinking.',
+        description: 'Evaluate PriceFx consulting expertise and domain knowledge.',
         questions: [
-            "How many piano tuners are there in Chicago?",
-            "If you were a product manager for a toaster, how would you improve it?",
-            "Solve this riddle: I speak without a mouth and hear without ears. I have no body, but I come alive with wind. What am I?",
-            "Describe how you would design an elevator system for a 50-story building.",
-            "If you had unlimited resources, what problem would you solve and why?"
+            "What is your experience with PriceFx platform implementations?",
+            "Explain the key modules in PriceFx and their business use cases.",
+            "How would you approach a pricing optimization project for a retail client?",
+            "Describe a complex pricing scenario you've handled and how you resolved it.",
+            "What are the best practices for PriceFx data integration and migration?"
         ]
     },
-    confidence: {
-        title: 'Confidence',
+    developer: {
+        title: 'Software Developer',
         icon: Sparkles,
-        description: 'Gauge self-assurance and leadership potential.',
+        description: 'Assess technical skills and software development expertise.',
         questions: [
-            "What is your biggest professional achievement?",
-            "Tell me about a time you failed. What did you learn?",
-            "Why should we hire you over other candidates?",
-            "Describe a time you had to persuade someone to your point of view.",
-            "How do you handle criticism?"
+            "Describe your experience with software development and your preferred tech stack.",
+            "Explain the difference between object-oriented and functional programming.",
+            "How do you approach debugging a complex production issue?",
+            "Walk me through how you would design a scalable REST API.",
+            "What are your strategies for writing clean, maintainable code?"
+        ]
+    },
+    hr: {
+        title: 'HR Related Questions',
+        icon: PenTool,
+        description: 'General HR and behavioral assessment questions.',
+        questions: [
+            "Why are you interested in this position?",
+            "Describe a time when you worked effectively in a team.",
+            "How do you handle conflicts with colleagues?",
+            "What are your salary expectations and notice period?",
+            "Where do you see yourself in 5 years?"
         ]
     }
 };
